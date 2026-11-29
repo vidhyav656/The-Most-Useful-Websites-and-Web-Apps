@@ -131,6 +131,7 @@
 | [ceramiccoatingshopsnearme.com](https://ceramiccoatingshopsnearme.com/) | Browse an independent US ceramic-coating shop directory and read coating guides; try the Austin shop map with service filters. |
 | [kdpbook.io/kdp/word-search-maker](https://kdpbook.io/kdp/word-search-maker) | Make a printable word search from your own words, with the answer key on the next page. Free and no signup. |
 | [omnichordonline](https://www.omnichordonline.com/) | It is an online simulator for the classic instrument **Omnichord OM-27**. |
+| [stlpal.com](https://stlpal.com/) | Resize, repair and convert 3D printing files (STL, 3MF, OBJ, GLB) in your browser without uploading them. |
 | [profscout.com](https://profscout.com) | Find professors by research field and university when you are looking for a research lab or advisor. |
 | [calnex.pro](https://calnex.pro) | 217 free online calculators and unit converters in 12 languages: unit conversion, BMI, loans, currency and physics formulas, all running in the browser with no sign-up. |
 | [icodelab.dev](https://icodelab.dev/en/tools) | Browser tools for everyday work: merge, split and compress PDFs, compress images, make QR codes, extract text from photos, plus regex, cron and Unix timestamp helpers for developers. No sign-up. |
