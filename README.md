@@ -16,6 +16,7 @@
 | [jotti.org](http://jotti.org) | Scan any suspicious file or email attachment for viruses. |
 | [wolframalpha.com](http://wolframalpha.com) | Gets answers directly without searching – see more Wolfram tips. |
 | [studyarena.com](https://studyarena.com) | Compare three AI explanations of a study question for free; vote before revealing the model names. |
+| [kite.new](https://kite.new) | Design UI on a shared canvas with your team and AI agents (Claude, ChatGPT, Cursor) that draw real, editable layers. Free plan. |
 | [flightstats.com](http://flightstats.com) | Track flight status at airports worldwide. |
 | [unsplash.com](http://unsplash.com) | The best place to download images absolutely free. |
 | [videos.pexels.com](http://videos.pexels.com) | An online library of free HD videos you can use everywhere. Also see videvo.net. |
