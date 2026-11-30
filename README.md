@@ -35,6 +35,7 @@
 | [concreteestimatorhub.com](https://concreteestimatorhub.com/) | Estimate concrete slabs, bags, ready-mix versus bags, driveways, footings, and project costs before buying materials. |
 | [Mini Golf Cost Calculator](https://minigolfspots.com/mini-golf-cost-calculator) | Estimate mini golf rounds, parties and group outing costs from entered prices, fees, taxes, gratuity and deposits; displays USD, works without an account and does not supply live venue prices. |
 | [calculatorcampus.com](https://www.calculatorcampus.com/) | Practical online calculators with formulas, assumptions, worked examples, and named sources. |
+| [PayCalcUSA](https://paycalcusa.com) | Free paycheck calculator for all 50 US states — see your take-home pay after federal and state taxes, no sign-up. |
 | [pdfescape.com](http://pdfescape.com) | Lets you quickly edit PDF in the browser without Acrobat. |
 | [draw.io](http://draw.io) | Create diagrams, wireframe and flowcharts in the browser. |
 | [pic2vector.com](https://pic2vector.com/) | Convert PNG, JPG and WebP images to SVG right in your browser, free and without uploading files. |
