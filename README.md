@@ -145,3 +145,4 @@
 | [stagepeek.live](https://stagepeek.live/) | Preview 2D seating charts and interactive 3D concert stage views from any seat across
 | [feeslate.com](https://feeslate.com/) | 26 free, source-cited U.S. fee calculators for marketplaces (eBay, Etsy, Amazon FBA, Walmart, TikTok Shop, Shopify), reselling, payment processors (Stripe, PayPal, Square, Venmo), freelancers, and Copart/IAAI/Manheim car auctions, with forward payout and reverse target-price math. No sign-up. |
 | [genaya.com/tools](https://www.genaya.com/tools) | 10 free tools for service businesses: make an invoice or an estimate and save it as a PDF, or price a job, an hourly rate or a margin, and see what missed calls and no-shows cost. No sign-up, runs in the browser, nothing typed is stored. |
+| [shortdramabase.com](https://shortdramabase.com/) | Find, save and track vertical short dramas across ReelShort, DramaBox and 18 other apps, with episode counts and where to watch. |
