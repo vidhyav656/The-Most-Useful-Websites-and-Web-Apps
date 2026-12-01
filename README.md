@@ -24,6 +24,7 @@
 | [e.ggtimer.com](http://e.ggtimer.com) | A simple online timer for your daily needs. |
 | [random.org](http://random.org) | Pick random numbers, flip coins, and more. |
 | [secretsantagenerator.xyz](https://secretsantagenerator.xyz/) | Draw names for a Secret Santa gift exchange (3 to 200 people) with exclusions and a budget, then share one private link per person or print slips. No sign-up, no emails. |
+| [decomytree.link](https://decomytree.link/) | Make an online Christmas tree and share one link; friends hang gifts with notes that stay wrapped until December 25. Free, and friends need no app or account to leave a note. |
 | [earn.com](http://earn.com) | Replace your email with a mailbox that pays when you reply to someone’s email. |
 | [myfonts.com/WhatTheFont](http://myfonts.com/WhatTheFont) | Upload an image of any text and quickly determine the font family. |
 | [fonts.google.com](http://fonts.google.com) | The best collection of open source fonts that you can use anywhere without restrictions. |
@@ -147,3 +148,5 @@
 | [feeslate.com](https://feeslate.com/) | 26 free, source-cited U.S. fee calculators for marketplaces (eBay, Etsy, Amazon FBA, Walmart, TikTok Shop, Shopify), reselling, payment processors (Stripe, PayPal, Square, Venmo), freelancers, and Copart/IAAI/Manheim car auctions, with forward payout and reverse target-price math. No sign-up. |
 | [genaya.com/tools](https://www.genaya.com/tools) | 10 free tools for service businesses: make an invoice or an estimate and save it as a PDF, or price a job, an hourly rate or a margin, and see what missed calls and no-shows cost. No sign-up, runs in the browser, nothing typed is stored. |
 | [topmac.app](https://topmac.app/) | Find good Mac apps in a hand-picked directory: browse by category, see pricing and Homebrew install counts. |
+| [PdfWord](https://pdfwordtools.pages.dev) | 61 free PDF tools that run 100% in your browser. |
+| [audiovisualizeronline.com](https://audiovisualizeronline.com) | Free client-side browser audio visualizer (Web Audio API + WebCodecs) with 15 modes—spectrum bars, radial rings, live mic, lyric video, Spotify Canvas, LRC-to-SRT, and sound wave art—plus local MP4, WebM, PNG, and SVG export with no sign-up and zero file uploads. |
