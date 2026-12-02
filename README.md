@@ -150,3 +150,4 @@
 | [topmac.app](https://topmac.app/) | Find good Mac apps in a hand-picked directory: browse by category, see pricing and Homebrew install counts. |
 | [PdfWord](https://pdfwordtools.pages.dev) | 61 free PDF tools that run 100% in your browser. |
 | [audiovisualizeronline.com](https://audiovisualizeronline.com) | Free client-side browser audio visualizer (Web Audio API + WebCodecs) with 15 modes—spectrum bars, radial rings, live mic, lyric video, Spotify Canvas, LRC-to-SRT, and sound wave art—plus local MP4, WebM, PNG, and SVG export with no sign-up and zero file uploads. |
+| [antgames.ai](https://antgames.ai/) | Free original browser games with no sign-up, no downloads, and no pay-to-win: Warship Workshop (3D warship builder & space auto battler), Bridge Stress Test (60-level bridge physics simulation), Scarecrow Smasher (move-only arena brawler), and Star Against the Dark (orbiting-worlds space roguelite). |
