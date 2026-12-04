@@ -150,3 +150,4 @@
 | [topmac.app](https://topmac.app/) | Find good Mac apps in a hand-picked directory: browse by category, see pricing and Homebrew install counts. |
 | [PdfWord](https://pdfwordtools.pages.dev) | 61 free PDF tools that run 100% in your browser. |
 | [audiovisualizeronline.com](https://audiovisualizeronline.com) | Free client-side browser audio visualizer (Web Audio API + WebCodecs) with 15 modes—spectrum bars, radial rings, live mic, lyric video, Spotify Canvas, LRC-to-SRT, and sound wave art—plus local MP4, WebM, PNG, and SVG export with no sign-up and zero file uploads. |
+| [billsmith.app](https://billsmith.app/) | Make an invoice, estimate or receipt in your browser and download a PDF or Word file, with UK VAT, CIS and US sales tax built in, plus 130+ free calculators for building trades. Free, no sign-up, no watermark. |
