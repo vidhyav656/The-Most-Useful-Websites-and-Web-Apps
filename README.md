@@ -150,3 +150,4 @@
 | [topmac.app](https://topmac.app/) | Find good Mac apps in a hand-picked directory: browse by category, see pricing and Homebrew install counts. |
 | [PdfWord](https://pdfwordtools.pages.dev) | 61 free PDF tools that run 100% in your browser. |
 | [audiovisualizeronline.com](https://audiovisualizeronline.com) | Free client-side browser audio visualizer (Web Audio API + WebCodecs) with 15 modes—spectrum bars, radial rings, live mic, lyric video, Spotify Canvas, LRC-to-SRT, and sound wave art—plus local MP4, WebM, PNG, and SVG export with no sign-up and zero file uploads. |
+| [cv.cm/en/tests](https://cv.cm/en/tests/) | 204 free personality tests and fan quizzes in 9 languages: Big Five, MBTI-style 16 types, love language, career, plus which-character-are-you quizzes for anime, games and books. Scored in the browser, no sign-up. |
