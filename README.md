@@ -150,3 +150,4 @@
 | [topmac.app](https://topmac.app/) | Find good Mac apps in a hand-picked directory: browse by category, see pricing and Homebrew install counts. |
 | [PdfWord](https://pdfwordtools.pages.dev) | 61 free PDF tools that run 100% in your browser. |
 | [audiovisualizeronline.com](https://audiovisualizeronline.com) | Free client-side browser audio visualizer (Web Audio API + WebCodecs) with 15 modes—spectrum bars, radial rings, live mic, lyric video, Spotify Canvas, LRC-to-SRT, and sound wave art—plus local MP4, WebM, PNG, and SVG export with no sign-up and zero file uploads. |
+| [mimikflow.com/tools](https://mimikflow.com/tools) | 6 free LinkedIn prospecting tools: turn a meeting goal into invitations to send per week, compare your acceptance and reply rates with 50,930 real invitations, write a first message or a connection note within the character limit, and estimate what a setter costs and what prospecting brings in. No sign-up, runs in the browser. |
