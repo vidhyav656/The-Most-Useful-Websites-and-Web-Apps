@@ -23,6 +23,8 @@
 | [everytimezone.com](http://everytimezone.com) | A less confusing view of the world time zones. |
 | [e.ggtimer.com](http://e.ggtimer.com) | A simple online timer for your daily needs. |
 | [random.org](http://random.org) | Pick random numbers, flip coins, and more. |
+| [chatexhibit.app](https://chatexhibit.app/) | Turn an exported WhatsApp, iMessage, Telegram, Instagram or Messenger chat into a numbered PDF with voice notes transcribed in place and the file's SHA-256 on the cover. Free preview. |
+| [gptwatermarkremover.app](https://gptwatermarkremover.app/) | Paste AI-written text to find and remove invisible Unicode characters (zero-width spaces, narrow no-break spaces) and see exactly what was removed. Free up to 3,000 characters, runs in the browser. |
 | [secretsantagenerator.xyz](https://secretsantagenerator.xyz/) | Draw names for a Secret Santa gift exchange (3 to 200 people) with exclusions and a budget, then share one private link per person or print slips. No sign-up, no emails. |
 | [decomytree.link](https://decomytree.link/) | Make an online Christmas tree and share one link; friends hang gifts with notes that stay wrapped until December 25. Free, and friends need no app or account to leave a note. |
 | [leftrightchristmas.com](https://leftrightchristmas.com/) | Free TV host kit for Christmas parties: balanced Left-Right story teleprompter with voice sync, White Elephant steal tracker, and QR Ugly Sweater live voting rooms (free for up to 15 voters, no sign-up or app install). |
