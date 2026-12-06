@@ -102,6 +102,7 @@
 | [iqmaxxing.org](https://iqmaxxing.org/) | Free working-memory training in the browser with no account: dual and quad n-back, span tasks, reaction time and Stroop, with every run charted. |
 | [careclinic.io](https://careclinic.io/) | Log symptoms, medications, mood, sleep, and daily health notes in a browser-based health journal. |
 | [class-central.com](http://class-central.com) | A directory of free online courses offered by universities worldwide. |
+| [botstest.com](https://botstest.com/) | Find robot models and their source-linked specifications, then browse embodied AI datasets, benchmarks, and learning roadmaps. |
 | [Online Lists Maker](https://onlinelistsmaker.com/) | Free online list maker, create and share lists instantly with no signup. |rsities worldwide. |
 | [googleartproject.com](http://googleartproject.com) | Discover museums, famous paintings and art treasure from all around the world. |
 | [instructables.com](http://instructables.com) | Step-by-step guides on how to build anything and everything. |
@@ -151,3 +152,4 @@
 | [PdfWord](https://pdfwordtools.pages.dev) | 61 free PDF tools that run 100% in your browser. |
 | [audiovisualizeronline.com](https://audiovisualizeronline.com) | Free client-side browser audio visualizer (Web Audio API + WebCodecs) with 15 modes—spectrum bars, radial rings, live mic, lyric video, Spotify Canvas, LRC-to-SRT, and sound wave art—plus local MP4, WebM, PNG, and SVG export with no sign-up and zero file uploads. |
 | [Resource Planet (资料星球)](https://resources.packscena.com/) | A Chinese-language catalog of learning and creative materials, organized by topic with some file-list previews. Materials link to Quark or Baidu cloud shares that may require an account. |
+| [PagalHo](https://www.pagalho.co.uk/) | Free online calculators and everyday tools: age, percentage, word, unit and QR code tools that run in the browser with no sign-up. |
