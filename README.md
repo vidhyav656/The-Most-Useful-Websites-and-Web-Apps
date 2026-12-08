@@ -39,6 +39,7 @@
 | [homestyler.com](http://homestyler.com) | Design from scratch or re-model your home in 3D. |
 | [concreteestimatorhub.com](https://concreteestimatorhub.com/) | Estimate concrete slabs, bags, ready-mix versus bags, driveways, footings, and project costs before buying materials. |
 | [Mini Golf Cost Calculator](https://minigolfspots.com/mini-golf-cost-calculator) | Estimate mini golf rounds, parties and group outing costs from entered prices, fees, taxes, gratuity and deposits; displays USD, works without an account and does not supply live venue prices. |
+| [DeedArc Bridging Finance Calculator](https://deedarc.com/quote/) | Estimate net proceeds, borrowing costs and possible repayment gaps for UK limited companies considering short-term property finance. Free to use without an account. |
 | [calculatorcampus.com](https://www.calculatorcampus.com/) | Practical online calculators with formulas, assumptions, worked examples, and named sources. |
 | [PayCalcUSA](https://paycalcusa.com) | Free paycheck calculator for all 50 US states — see your take-home pay after federal and state taxes, no sign-up. |
 | [pdfescape.com](http://pdfescape.com) | Lets you quickly edit PDF in the browser without Acrobat. |
