@@ -98,6 +98,7 @@
 | [sumopaint.com](http://sumopaint.com) | An excellent layer-based online image editor. |
 | [PixelArtHive Pixel Art Upscaler](https://pixelarthive.com/pixel-art-upscaler) | Resize finished pixel art and sprites without blur, directly in your browser. |
 | [deerimage.com](https://deerimage.com/) | Free browser-based image tools for compression, conversion, resizing, ID photos, signatures and drawing without sign-up. |
+| [mp4mini.com](https://mp4mini.com/) | Compress a video to an exact file size (5, 8, 10, 20, 25, 50 MB or any custom MB target for Notion, GitHub, Discord, Gmail, and WhatsApp) 100% locally in your browser via WebCodecs and FFmpeg.wasm — free, no sign-up, no watermark, and zero file uploads. |
 | [vectr.com](http://vectr.com) | Create vector graphics and export them as SVG or PNG files. |
 | twitterbots | Create your own Twitter bots that can auto-reply, DM, follow people and more. |
 | [headspace.com](http://headspace.com) | Learn the art of meditation and reduce stress, focus more and even sleep better. |
