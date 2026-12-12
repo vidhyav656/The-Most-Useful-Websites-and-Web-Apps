@@ -8,6 +8,7 @@
 | [slides.com](http://slides.com) | Create pixel-perfect slide decks and broadcast your presentations to an audience of any size from anywhere. |
 | [screenshot.guru](http://screenshot.guru) | Take high-resolution screenshots of web pages on mobile and desktops. |
 | [dictation.io](http://dictation.io) | Accurate and quick voice recognition in your browser itself. |
+| [getyoutubetranscript.com](https://getyoutubetranscript.com) | Get the timestamped transcript of a YouTube video in about a second, in any caption language the video has. |
 | [reverse.photos](http://reverse.photos) | Upload an image and find similar pictures on the web. |
 | [copychar.cc](http://copychar.cc) | Copy special characters and emojis that aren’t on your keyboard. |
 | [codeacademy.com](http://codeacademy.com) | The best place to learn coding online. |
