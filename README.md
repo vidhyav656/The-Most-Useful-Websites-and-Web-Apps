@@ -104,6 +104,7 @@
 | [运动营养健康指南](https://jiangweiqi001.github.io/sports-nutrition-health/search.html) | Free searchable Chinese-language guide with 465 Q&As on strength training, running, nutrition, and recovery. It prioritizes authoritative guidelines, professional society position statements, and systematic reviews. Each answer shows an evidence grade and references. |
 | [iqmaxxing.org](https://iqmaxxing.org/) | Free working-memory training in the browser with no account: dual and quad n-back, span tasks, reaction time and Stroop, with every run charted. |
 | [careclinic.io](https://careclinic.io/) | Log symptoms, medications, mood, sleep, and daily health notes in a browser-based health journal. |
+| [healthvietnam.com](https://healthvietnam.com/en/tools) | Free, no-signup browser-private clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, lipids, blood pressure) plus a 15-language evidence-based health reference directory, 5 `SKILL.md` skills, and zero-auth Remote MCP (informational, non-diagnostic). |
 | [class-central.com](http://class-central.com) | A directory of free online courses offered by universities worldwide. |
 | [botstest.com](https://botstest.com/) | Find robot models and their source-linked specifications, then browse embodied AI datasets, benchmarks, and learning roadmaps. |
 | [Online Lists Maker](https://onlinelistsmaker.com/) | Free online list maker, create and share lists instantly with no signup. |rsities worldwide. |
