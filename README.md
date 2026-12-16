@@ -153,6 +153,7 @@
 | [genaya.com/tools](https://www.genaya.com/tools) | 10 free tools for service businesses: make an invoice or an estimate and save it as a PDF, or price a job, an hourly rate or a margin, and see what missed calls and no-shows cost. No sign-up, runs in the browser, nothing typed is stored. |
 | [topmac.app](https://topmac.app/) | Find good Mac apps in a hand-picked directory: browse by category, see pricing and Homebrew install counts. |
 | [PdfWord](https://pdfwordtools.pages.dev) | 61 free PDF tools that run 100% in your browser. |
+| [tryklakk.com](https://tryklakk.com/en/keyboard-sounds/) | Listen to and compare 14 keyboard sound packs in your browser for free. The optional Windows and Mac apps each offer a three-day trial, then require a separate one-time purchase. |
 | [audiovisualizeronline.com](https://audiovisualizeronline.com) | Free client-side browser audio visualizer (Web Audio API + WebCodecs) with 15 modes—spectrum bars, radial rings, live mic, lyric video, Spotify Canvas, LRC-to-SRT, and sound wave art—plus local MP4, WebM, PNG, and SVG export with no sign-up and zero file uploads. |
 | [Resource Planet (资料星球)](https://resources.packscena.com/) | A Chinese-language catalog of learning and creative materials, organized by topic with some file-list previews. Materials link to Quark or Baidu cloud shares that may require an account. |
 | [PagalHo](https://www.pagalho.co.uk/) | Free online calculators and everyday tools: age, percentage, word, unit and QR code tools that run in the browser with no sign-up. |
