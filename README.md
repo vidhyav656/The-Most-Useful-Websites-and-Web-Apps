@@ -112,6 +112,7 @@
 | [flowgram.com](http://flowgram.com) | Make data-driven graphics, charts and infographics. Also see adioma.com and eas.ly. |
 | [marvelapp.com](http://marvelapp.com) | Create interactive wireframes and product mockups. |
 | [slide.ly](http://slide.ly) | Make marketing videos and branded stories for Instagram, Facebook and YouTube trailers. Also see animoto.com and biteable.com. |
+| [spokesx.com/tools](https://www.spokesx.com/tools) | Five free browser planning tools for short-form marketing videos: 15s-60s spoken script timer, TikTok/Reels/Shorts 9:16 safe-zone previewer, credit and production cost calculators, and synthetic-media disclosure checklist. No sign-up. |
 | [gohighbrow.com](http://gohighbrow.com) | Take bite-sized courses on a variety of topics, chapters are delivered by email every morning. |
 | [htmlmail.pro](http://htmlmail.pro) | Send rich-text emails with gmail mail merge. |
 | [wirecutter.com](http://wirecutter.com) | Whether you need a vacuum cleaner or an SD card, this is the best product recommendation website on the Internet. |
