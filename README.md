@@ -5,6 +5,7 @@
 | [archive.is](http://archive.is) | Take a snapshot of any web page and it will be exist forever even if the original page is gone. |
 | [autodraw.com](http://autodraw.com) | Create freehand doodles and watch them magically transform into beautiful drawings powered by machine learning. |
 | [fast.com](http://fast.com) | Check the current speed of your Internet connection. |
+| [freeprintertestpage.com](https://freeprintertestpage.com/) | Print a Letter or A4 test sheet to check colors, fine lines and scaling with a built-in ruler. |
 | [slides.com](http://slides.com) | Create pixel-perfect slide decks and broadcast your presentations to an audience of any size from anywhere. |
 | [screenshot.guru](http://screenshot.guru) | Take high-resolution screenshots of web pages on mobile and desktops. |
 | [dictation.io](http://dictation.io) | Accurate and quick voice recognition in your browser itself. |
