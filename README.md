@@ -155,4 +155,5 @@
 | [PdfWord](https://pdfwordtools.pages.dev) | 61 free PDF tools that run 100% in your browser. |
 | [audiovisualizeronline.com](https://audiovisualizeronline.com) | Free client-side browser audio visualizer (Web Audio API + WebCodecs) with 15 modes—spectrum bars, radial rings, live mic, lyric video, Spotify Canvas, LRC-to-SRT, and sound wave art—plus local MP4, WebM, PNG, and SVG export with no sign-up and zero file uploads. |
 | [Resource Planet (资料星球)](https://resources.packscena.com/) | A Chinese-language catalog of learning and creative materials, organized by topic with some file-list previews. Materials link to Quark or Baidu cloud shares that may require an account. |
+| [WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/?shader=storm-cloud) | Read, copy or download the WGSL shaders for clouds and lightning flashes, even in a browser without WebGPU. |
 | [PagalHo](https://www.pagalho.co.uk/) | Free online calculators and everyday tools: age, percentage, word, unit and QR code tools that run in the browser with no sign-up. |
