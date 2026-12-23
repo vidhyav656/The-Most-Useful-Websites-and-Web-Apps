@@ -21,6 +21,7 @@
 | [unsplash.com](http://unsplash.com) | The best place to download images absolutely free. |
 | [videos.pexels.com](http://videos.pexels.com) | An online library of free HD videos you can use everywhere. Also see videvo.net. |
 | [everytimezone.com](http://everytimezone.com) | A less confusing view of the world time zones. |
+| [overlap-almanac.burts.ai](https://overlap-almanac.burts.ai/) | Find shared working hours and check public holidays before scheduling a recurring call across cities. |
 | [e.ggtimer.com](http://e.ggtimer.com) | A simple online timer for your daily needs. |
 | [random.org](http://random.org) | Pick random numbers, flip coins, and more. |
 | [chatexhibit.app](https://chatexhibit.app/) | Turn an exported WhatsApp, iMessage, Telegram, Instagram or Messenger chat into a numbered PDF with voice notes transcribed in place and the file's SHA-256 on the cover. Free preview. |
