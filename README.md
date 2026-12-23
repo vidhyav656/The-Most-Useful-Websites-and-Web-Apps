@@ -22,6 +22,7 @@
 | [videos.pexels.com](http://videos.pexels.com) | An online library of free HD videos you can use everywhere. Also see videvo.net. |
 | [everytimezone.com](http://everytimezone.com) | A less confusing view of the world time zones. |
 | [e.ggtimer.com](http://e.ggtimer.com) | A simple online timer for your daily needs. |
+| [Boxing Round Timer](https://z-ax.com/boxingtimer/boxing-round-timer/) | Free boxing round timer in the browser, no sign-up: set rounds, work, rest and warm-up, with a bell at each round change. |
 | [random.org](http://random.org) | Pick random numbers, flip coins, and more. |
 | [chatexhibit.app](https://chatexhibit.app/) | Turn an exported WhatsApp, iMessage, Telegram, Instagram or Messenger chat into a numbered PDF with voice notes transcribed in place and the file's SHA-256 on the cover. Free preview. |
 | [gptwatermarkremover.app](https://gptwatermarkremover.app/) | Paste AI-written text to find and remove invisible Unicode characters (zero-width spaces, narrow no-break spaces) and see exactly what was removed. Free up to 3,000 characters, runs in the browser. |
