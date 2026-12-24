@@ -28,6 +28,7 @@
 | [secretsantagenerator.xyz](https://secretsantagenerator.xyz/) | Draw names for a Secret Santa gift exchange (3 to 200 people) with exclusions and a budget, then share one private link per person or print slips. No sign-up, no emails. |
 | [decomytree.link](https://decomytree.link/) | Make an online Christmas tree and share one link; friends hang gifts with notes that stay wrapped until December 25. Free, and friends need no app or account to leave a note. |
 | [leftrightchristmas.com](https://leftrightchristmas.com/) | Free TV host kit for Christmas parties: balanced Left-Right story teleprompter with voice sync, White Elephant steal tracker, and QR Ugly Sweater live voting rooms (free for up to 15 voters, no sign-up or app install). |
+| [z-ax.com/countdown/new-year-2027](https://z-ax.com/countdown/new-year-2027/) | Live New Year 2027 countdown in your own time zone, plus a table of when 2027 starts in 12 cities from Kiritimati to Honolulu, converted to your local time. Free, no sign-up. |
 | [earn.com](http://earn.com) | Replace your email with a mailbox that pays when you reply to someone’s email. |
 | [myfonts.com/WhatTheFont](http://myfonts.com/WhatTheFont) | Upload an image of any text and quickly determine the font family. |
 | [fonts.google.com](http://fonts.google.com) | The best collection of open source fonts that you can use anywhere without restrictions. |
