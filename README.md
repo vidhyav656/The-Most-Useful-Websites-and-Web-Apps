@@ -97,6 +97,7 @@
 | [designer.io](http://designer.io) | A full-featured vector drawing tool that works everywhere. |
 | [sumopaint.com](http://sumopaint.com) | An excellent layer-based online image editor. |
 | [PixelArtHive Pixel Art Upscaler](https://pixelarthive.com/pixel-art-upscaler) | Resize finished pixel art and sprites without blur, directly in your browser. |
+| [imagesplitter.tools](https://imagesplitter.tools/) | Split a photo into a grid in your browser and download a ZIP of tiles numbered by row and column. |
 | [deerimage.com](https://deerimage.com/) | Free browser-based image tools for compression, conversion, resizing, ID photos, signatures and drawing without sign-up. |
 | [vectr.com](http://vectr.com) | Create vector graphics and export them as SVG or PNG files. |
 | twitterbots | Create your own Twitter bots that can auto-reply, DM, follow people and more. |
