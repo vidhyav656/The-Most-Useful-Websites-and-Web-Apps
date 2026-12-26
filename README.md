@@ -156,3 +156,4 @@
 | [audiovisualizeronline.com](https://audiovisualizeronline.com) | Free client-side browser audio visualizer (Web Audio API + WebCodecs) with 15 modes—spectrum bars, radial rings, live mic, lyric video, Spotify Canvas, LRC-to-SRT, and sound wave art—plus local MP4, WebM, PNG, and SVG export with no sign-up and zero file uploads. |
 | [Resource Planet (资料星球)](https://resources.packscena.com/) | A Chinese-language catalog of learning and creative materials, organized by topic with some file-list previews. Materials link to Quark or Baidu cloud shares that may require an account. |
 | [PagalHo](https://www.pagalho.co.uk/) | Free online calculators and everyday tools: age, percentage, word, unit and QR code tools that run in the browser with no sign-up. |
+| [FreeImageMerger](https://freeimagemerger.com/) | Free in-browser image merger, overlapping screenshot stitcher, and A4/US Letter contact sheet maker (PDF/PNG/JPG export). No upload, no watermark, no sign-up. |
