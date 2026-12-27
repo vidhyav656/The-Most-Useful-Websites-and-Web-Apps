@@ -135,6 +135,7 @@
 | [webapps.directory](https://webapps.directory) | A curated directory of web apps that run in the browser, including design and dev tools, editors, converters and games. |
 | [customspinnerwheel.com](https://customspinnerwheel.com) | Spin a customizable wheel to pick random names, split into teams, or draw giveaway winners. Free, no signup. |
 | [lemonlawfinder.com](https://lemonlawfinder.com/) | Check for free whether your car counts as a lemon under your US state's lemon law, with plain-English guides to every state's law and a buyback calculator. |
+| [Wheel Offset Calculator](https://carrimvisualizer.com/wheel-offset-calculator/) | Compare two wheel and tire setups to see how far the inner and outer rim edges move and how tire diameter changes. |
 | [ceramiccoatingshopsnearme.com](https://ceramiccoatingshopsnearme.com/) | Browse an independent US ceramic-coating shop directory and read coating guides; try the Austin shop map with service filters. |
 | [kdpbook.io/kdp/word-search-maker](https://kdpbook.io/kdp/word-search-maker) | Make a printable word search from your own words, with the answer key on the next page. Free and no signup. |
 | [omnichordonline](https://www.omnichordonline.com/) | It is an online simulator for the classic instrument **Omnichord OM-27**. |
