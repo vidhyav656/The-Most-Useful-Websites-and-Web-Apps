@@ -49,6 +49,7 @@
 | [wetransfer.com](http://wetransfer.com) | For sharing really big files online. |
 | [file.pizza](http://file.pizza) | Peer to peer file transfer over WebRTC without any middleman. |
 | [snapdrop.com](http://snapdrop.com) | Like Apple AirDrop but for the web. Share files directly between devices in the same network without having to upload them to any server first. |
+| [file.tc](https://www.file.tc/) | Send files, text and links between a phone and a computer's browser by scanning a QR code, also across different networks. |
 | [hundredzeros.com](http://hundredzeros.com) | The site lets you download free Kindle books. |
 | [app.grammarly.com](http://app.grammarly.com) | Check your writing for spelling, style, and grammatical errors. |
 | [noteflight.com](http://noteflight.com) | Print music sheets, write your own music online ( review). |
