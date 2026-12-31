@@ -43,6 +43,7 @@
 | [PayCalcUSA](https://paycalcusa.com) | Free paycheck calculator for all 50 US states — see your take-home pay after federal and state taxes, no sign-up. |
 | [pdfescape.com](http://pdfescape.com) | Lets you quickly edit PDF in the browser without Acrobat. |
 | [draw.io](http://draw.io) | Create diagrams, wireframe and flowcharts in the browser. |
+| [onlinegenogrammaker.com](https://onlinegenogrammaker.com/) | Browser-based clinical genogram and ecomap editor with standard McGoldrick symbols and 3-generation templates. Free to draw and save locally with no sign-up; optional paid passes unlock watermark-free vector PDF/SVG and Word exports. |
 | [pic2vector.com](https://pic2vector.com/) | Convert PNG, JPG and WebP images to SVG right in your browser, free and without uploading files. |
 | [web.skype.com](http://web.skype.com) | Make voice and video calls in your browser with Skype. |
 | [onlineocr.net](http://onlineocr.net) | Recognize text from scanned PDFs – see other OCR tools. |
