@@ -41,6 +41,7 @@
 | [Mini Golf Cost Calculator](https://minigolfspots.com/mini-golf-cost-calculator) | Estimate mini golf rounds, parties and group outing costs from entered prices, fees, taxes, gratuity and deposits; displays USD, works without an account and does not supply live venue prices. |
 | [calculatorcampus.com](https://www.calculatorcampus.com/) | Practical online calculators with formulas, assumptions, worked examples, and named sources. |
 | [PayCalcUSA](https://paycalcusa.com) | Free paycheck calculator for all 50 US states — see your take-home pay after federal and state taxes, no sign-up. |
+| [bazichartcalculator.com](https://bazichartcalculator.com/) | Free Chinese Four Pillars of Destiny (BaZi) birth chart calculator with optional true solar time adjustment and Five Elements breakdown. Runs locally in the browser with no sign-up; optional paid upgrade unlocks an extended reading and video export. |
 | [pdfescape.com](http://pdfescape.com) | Lets you quickly edit PDF in the browser without Acrobat. |
 | [draw.io](http://draw.io) | Create diagrams, wireframe and flowcharts in the browser. |
 | [pic2vector.com](https://pic2vector.com/) | Convert PNG, JPG and WebP images to SVG right in your browser, free and without uploading files. |
